@@ -1,0 +1,1 @@
+8/11/22, working on pydobble is a fun thing to do, it's going to be in english when i'm done
